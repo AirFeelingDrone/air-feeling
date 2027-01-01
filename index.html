@@ -338,10 +338,10 @@
           <p>Poursuite rapprochée d'un pilote quad en préparation du Dakar.</p>
           <span class="watch">Regarder le film →</span>
         </a>
-        <a class="reel t3" href="https://www.instagram.com/reel/DhYVWFXIZGP/" target="_blank" rel="noopener" aria-label="Regarder le film mère noël en moto sur Instagram">
+        <a class="reel t3" href="https://www.instagram.com/reel/DhYVWFXIZGP/" target="_blank" rel="noopener" aria-label="Regarder le film Mère Noël en moto sur Instagram">
           <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
           <span class="cat">Moto</span>
-          <h3>La mère noël en moto</h3>
+          <h3>La Mère Noël en moto</h3>
           <p>Une virée moto filmée en collaboration, au ras du bitume.</p>
           <span class="watch">Regarder le film →</span>
         </a>
@@ -362,7 +362,7 @@
         <a class="reel t6" href="https://www.instagram.com/reel/DhdfaGHImZg/" target="_blank" rel="noopener" aria-label="Regarder le film sandboard Huacachina sur Instagram">
           <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
           <span class="cat">Sandboard</span>
-          <h3>Juan et Kylie, deux sandboarders à Huacachina - Perù</h3>
+          <h3>Juan et Kylie, deux sandboarders à Huacachina, Pérou</h3>
           <p>L'histoire d'un ride de dune à Huacachina - Pérou</p>
           <span class="watch">Regarder le film →</span>
         </a>
@@ -388,7 +388,7 @@
     <div class="wrap">
       <div class="sec-head">
         <span class="kicker">Prestations</span>
-        <h2>Bien plus qu'un outils, une histoire</h2>
+        <h2>Bien plus qu'un outil, une histoire</h2>
         <p>Le drone FPV en poursuite est plus qu'un outil, il raconte une histoire. Voici ce que Air Feeling filme pour les marques, les collectivités, les organisateurs et les particuliers, à Grenoble, en Auvergne-Rhône-Alpes et partout en France.</p>
       </div>
       <div class="skills">
@@ -578,12 +578,21 @@
           <a class="btn primary" href="mailto:airfeelingfpv@gmail.com?subject=Demande%20de%20devis%20FPV">airfeelingfpv@gmail.com</a>
           <a class="btn instagram" href="https://www.instagram.com/airfeelingfpv/" target="_blank" rel="noopener">Instagram @airfeelingfpv</a>
         </div>
-        <form class="contact-form" action="https://formsubmit.co/airfeelingfpv@gmail.com" method="POST">
+        <form class="contact-form" id="contact-form">
           <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
           <label>Email<input type="email" name="email" required autocomplete="email"></label>
           <label>Message<textarea name="message" rows="5" required placeholder="Votre projet, le lieu, la date envisagée…"></textarea></label>
           <button class="btn primary" type="submit">Envoyer ma demande</button>
         </form>
+        <script>
+          document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var f = new FormData(e.target);
+            var subject = 'Demande de devis FPV — ' + f.get('nom');
+            var body = f.get('message') + '\n\n' + f.get('nom') + '\n' + f.get('email');
+            window.location.href = 'mailto:airfeelingfpv@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+          });
+        </script>
       </div>
     </div>
   </section>
