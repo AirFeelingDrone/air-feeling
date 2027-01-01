@@ -1,254 +1,609 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air Feeling FPV — Prise de vue drone FPV à Grenoble | Films drone sport, événements, entreprise, Vidéo, Photo aérienne</title>
+<meta name="description" content="Basé à Grenoble, Air Feeling raconte l'histoire d'un sportif, d'un lieu ou d'un événement en plans au sol et en drone. Sport, événements, entreprise, tourisme, immobilier, automobile, fêtes et feux d'artifice. Interventions en Auvergne-Rhône-Alpes et partout en France.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://airfeeling.fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Air Feeling">
+<meta property="og:title" content="Air Feeling — Prise de vue drone FPV à Grenoble">
+<meta property="og:description" content="Air Feeling raconte l'histoire d'un sportif, d'un lieu ou d'un événement, en plans au sol et en FPV. Basé à Grenoble, interventions en Auvergne-Rhône-Alpes et partout en France.">
+<meta property="og:url" content="https://airfeeling.fr/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Air Feeling FPV — Prise de vue drone FPV à Grenoble">
+<meta name="twitter:description" content="Films drone et drone FPV en poursuite rapprochée : sport, événements, entreprise, tourisme, immobilier, automobile, fêtes. Basé à Grenoble, partout en France.">
+<meta name="theme-color" content="#020617">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Air Feeling",
+  "description": "Prise de vue drone FPV basé à Grenoble : films en poursuite rapprochée pour le sport, les événements, l'entreprise, le tourisme, l'immobilier, l'automobile et les fêtes.",
+  "url": "https://airfeeling.fr/",
+  "email": "airfeelingfpv@gmail.com",
+  "areaServed": ["Grenoble", "Auvergne-Rhône-Alpes", "France"],
+  "priceRange": "400 € – 800 €",
+  "sameAs": ["https://www.instagram.com/airfeelingfpv/"]
+}
+</script>
+<style>
+  :root{
+    --bg:#020617;
+    --bg-2:#020617;
+    --panel:#0f172a;
+    --panel-2:#111c33;
+    --line:rgba(255,255,255,.09);
+    --text:#e5e7eb;
+    --muted:#b6c2d2;
+    --accent:#38bdf8;
+    --accent-2:#38bdf8;
+    --radius:18px;
+    --max:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#020617;padding:.6rem 1rem;z-index:50;font-weight:700}
+  .skip:focus{left:0}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
 
-  <!-- SEO LOCAL -->
-  <title>Air Feeling | Pilote de drone professionnel – Vidéo & Photo aérienne</title>
-  <meta name="description" content="Air Feeling – Pilote de drone professionnel, vidéo par drone, photographie aérienne drone, Vidéo aérienne, photographie drone, inspection et valorisation de projets. Intervention locale et nationale." />
-  <meta name="keywords" content="drone professionnel, vidéo drone, photo aérienne, pilote drone, inspection drone" />
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:40;
+    background:rgba(2,6,23,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-weight:800;letter-spacing:.02em}
+  .brand .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:grid;place-items:center;color:#020617;
+  }
+  .brand small{display:block;font-weight:600;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:.62rem}
+  nav.main{margin-left:auto;display:flex;gap:1.3rem;flex-wrap:wrap}
+  nav.main a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+  nav.main a:hover{color:var(--text)}
+  .bar .actions{display:flex;gap:.6rem;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.62rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:700;
+    border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.04);
+    transition:transform .15s ease,background .15s ease;
+  }
+  .btn:hover{background:rgba(255,255,255,.1);transform:translateY(-1px)}
+  .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#020617;border-color:transparent}
+  .btn.primary:hover{filter:brightness(1.06)}
 
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Arial, sans-serif;
-      background: #020617;
-      color: #e5e7eb;
-    }
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    padding:5.5rem 0 4.5rem;
+    background:
+      radial-gradient(900px 480px at 85% -10%,rgba(56,189,248,.22),transparent 60%),
+      radial-gradient(800px 520px at -10% 30%,rgba(64,110,180,.20),transparent 60%),
+      linear-gradient(180deg,#0d1219 0%,var(--bg) 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:1px;background:var(--line);
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:.55rem;
+    text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:700;color:var(--accent);
+    border:1px solid rgba(56,189,248,.35);border-radius:999px;padding:.35rem .8rem;
+    background:rgba(56,189,248,.07);
+  }
+  h1{
+    font-size:clamp(2.3rem,6vw,4.3rem);
+    line-height:1.04;letter-spacing:-.02em;
+    margin:1.3rem 0 1.1rem;max-width:15ch;
+  }
+  h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--muted);max-width:62ch;margin:0 0 2rem}
+  .lead strong{color:var(--text)}
+  .hero .cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .hero .cta .btn{padding:.85rem 1.5rem;font-size:1.02rem}
+  .hero .proof-line{margin-top:2.2rem;color:var(--muted);font-size:.95rem;display:flex;gap:1.6rem;flex-wrap:wrap}
+  .hero .proof-line span{display:inline-flex;align-items:center;gap:.45rem}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
 
-    /* HERO VIDEO CINEMATIQUE */
-    .hero {
-      position: relative;
-      height: 100vh;
-      width: 100%;
-      overflow: hidden;
-    }
-    .hero video {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: translate(-50%, -50%);
-      z-index: 1;
-      filter: brightness(1.2) contrast(1.1) saturate(1.25);
-    }
-    .hero iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      filter: contrast(1.1) saturate(1.2);
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      height: 100%;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      background: radial-gradient(circle at center, rgba(56,189,248,0.18), rgba(2,6,23,0.85));
-      text-align: center;
-      padding: 20px;
-    }
-    h1 {
-      font-size: 3.5rem;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-      filter: drop-shadow(0 0 18px rgba(56,189,248,0.9));
-    }
+  /* ---------- Sections ---------- */
+  section{padding:4.5rem 0}
+  section.alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:70ch;margin-bottom:2.4rem}
+  .sec-head .kicker{margin-bottom:1rem}
+  h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.12;letter-spacing:-.015em;margin:0 0 .8rem}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.05rem}
 
-    section {
-      padding: 80px 20px;
-      max-width: 1200px;
-      margin: auto;
-    }
-    h2 {
-      color: #38bdf8;
-      margin-bottom: 30px;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-    }
+  /* ---------- Reels ---------- */
+  .reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.1rem}
+  .reel{
+    position:relative;display:flex;flex-direction:column;justify-content:flex-end;
+    min-height:300px;border-radius:var(--radius);overflow:hidden;text-decoration:none;
+    border:1px solid var(--line);padding:1.2rem;isolation:isolate;
+    transition:transform .18s ease,border-color .18s ease;
+  }
+  .reel:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.45)}
+  .reel::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--tile,linear-gradient(160deg,#22304a,#10151d))}
+  .reel::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg,transparent 35%,rgba(5,8,12,.88) 100%);
+  }
+  .reel .play{
+    position:absolute;top:1.1rem;right:1.1rem;width:42px;height:42px;border-radius:50%;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+    display:grid;place-items:center;color:#fff;backdrop-filter:blur(4px);
+  }
+  .reel .cat{text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;font-weight:700;color:var(--accent)}
+  .reel h3{margin:.35rem 0 .3rem;font-size:1.18rem;line-height:1.25}
+  .reel p{margin:0;color:#cfd9e6;font-size:.92rem}
+  .reel .watch{margin-top:.8rem;font-weight:700;font-size:.9rem;color:#fff}
+  .t1{--tile:linear-gradient(160deg,#7a3b1e,#1a120c)}
+  .t2{--tile:linear-gradient(160deg,#5c4a1f,#171208)}
+  .t3{--tile:linear-gradient(160deg,#1e4a5c,#0a1418)}
+  .t4{--tile:linear-gradient(160deg,#2c4a7a,#0d1522)}
+  .t5{--tile:linear-gradient(160deg,#1f6a6a,#0a1a1a)}
+  .t6{--tile:linear-gradient(160deg,#8a5a24,#1c130a)}
+  .t7{--tile:linear-gradient(160deg,#6a2f4a,#180c12)}
 
-    .services, .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 25px;
-    }
-    .card {
-      background: linear-gradient(145deg, #020617, #020617);
-      padding: 25px;
-      border-radius: 16px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-    }
+  /* ---------- Categories ---------- */
+  .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem}
+  .cat-card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem;transition:border-color .18s ease,transform .18s ease;
+  }
+  .cat-card:hover{border-color:rgba(56,189,248,.4);transform:translateY(-3px)}
+  .cat-card .icon{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:1rem;
+    background:rgba(56,189,248,.12);color:var(--accent);
+  }
+  .cat-card h3{margin:0 0 .5rem;font-size:1.2rem}
+  .cat-card p{margin:0;color:var(--muted)}
+  .cat-card ul{margin:.9rem 0 0;padding:0;list-style:none;color:var(--muted);font-size:.93rem}
+  .cat-card li{padding-left:1.15rem;position:relative;margin:.3rem 0}
+  .cat-card li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 
-    .gallery iframe {
-      width: 100%;
-      height: 250px;
-      border-radius: 14px;
-    }
+  /* ---------- Method ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;counter-reset:step}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+  .step .num{
+    counter-increment:step;
+    font-size:2.4rem;font-weight:800;line-height:1;
+    background:linear-gradient(92deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .step h3{margin:.8rem 0 .5rem;font-size:1.15rem}
+  .step p{margin:0;color:var(--muted)}
 
-    form {
-      display: grid;
-      gap: 15px;
-      max-width: 500px;
-    }
-    input, textarea, button {
-      padding: 14px;
-      border-radius: 10px;
-      border: none;
-      font-size: 1rem;
-    }
-    button {
-      background: #38bdf8;
-      color: #020617;
-      font-weight: bold;
-      cursor: pointer;
-    }
+  /* ---------- Tarifs ---------- */
+  .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem;align-items:stretch}
+  .price{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:2rem;display:flex;flex-direction:column;
+  }
+  .price.featured{
+    background:linear-gradient(170deg,var(--panel-2),var(--panel));
+    border-color:rgba(56,189,248,.5);
+    box-shadow:0 18px 50px rgba(0,0,0,.35);
+  }
+  .price .label{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:var(--accent)}
+  .price .amount{font-size:3rem;font-weight:800;letter-spacing:-.02em;margin:.6rem 0 .2rem}
+  .price .amount small{font-size:1rem;font-weight:600;color:var(--muted)}
+  .price p{color:var(--muted);margin:.4rem 0 1.2rem}
+  .price ul{list-style:none;margin:0 0 1.6rem;padding:0;color:var(--muted)}
+  .price li{padding-left:1.5rem;position:relative;margin:.45rem 0}
+  .price li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+  .price .btn{margin-top:auto;justify-content:center}
+  .prices-note{color:var(--muted);margin-top:1.4rem;font-size:.95rem}
 
-    footer {
-      text-align: center;
-      padding: 40px;
-      background: #020617;
-      font-size: 0.9rem;
-    }
-      .yt-link {
-      margin-top: 20px;
-      padding: 12px 26px;
-      border-radius: 999px;
-      background: rgba(255,255,255,0.05);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-      letter-spacing: 1px;
-      border: 2px solid rgba(255,255,255,0.8);
-      backdrop-filter: blur(6px);
-      transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    .yt-link:hover {
-      background: rgba(255,255,255,0.15);
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(255,255,255,0.25);
-    }
-	.yt-link:hover {
-		transform: translateY(-2px) scale(1.05);
-		box-shadow: 0 15px 35px rgba(225,48,108,0.55);
-		background: #E1306C;
-		border-color: #E1306C;
-	}
+  /* ---------- Cadre pro ---------- */
+  .frame{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+  .frame .item{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+  .frame h3{margin:0 0 .5rem;font-size:1.08rem}
+  .frame p{margin:0;color:var(--muted);font-size:.96rem}
 
-    .service-card {
-      text-align: center;
-    }
-    .service-icon {
-      width: 350px;
-      margin-bottom: 20px;
-      filter: drop-shadow(0 0 18px rgba(56,189,248,0.85)) drop-shadow(0 0 45px rgba(56,189,248,0.45));
-      transition: transform 0.3s ease, filter 0.3s ease;
-    }
-    .service-card:hover .service-icon {
-      transform: scale(1.12);
-      filter: drop-shadow(0 0 28px rgba(56,189,248,1)) drop-shadow(0 0 70px rgba(56,189,248,0.65));
-    }
+  /* ---------- Contact ---------- */
+  .contact-box{
+    border-radius:calc(var(--radius) + 6px);padding:3rem 2rem;text-align:center;
+    background:
+      radial-gradient(700px 340px at 50% -20%,rgba(56,189,248,.28),transparent 65%),
+      linear-gradient(170deg,var(--panel-2),var(--panel));
+    border:1px solid rgba(56,189,248,.35);
+  }
+  .contact-box h2{margin-bottom:.7rem}
+  .contact-box p{color:var(--muted);max-width:58ch;margin:0 auto 1.8rem}
+  .contact-box .cta{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .contact-box .btn{padding:.9rem 1.6rem;font-size:1.02rem}
 
+  footer{border-top:1px solid var(--line);padding:2.2rem 0;color:var(--muted);font-size:.92rem}
+  .foot{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+  footer a{text-decoration:none}
+  footer a:hover{color:var(--text)}
+  .foot nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+
+  @media (max-width:720px){
+    nav.main{display:none}
+    .hero{padding:3.5rem 0 3rem}
+    section{padding:3.2rem 0}
+    .reel{min-height:240px}
+    .contact-box{padding:2.2rem 1.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important}
+  }
+
+  .btn.instagram:hover{background:#E1306C;border-color:#E1306C;color:#fff}
+  .hero{isolation:isolate;min-height:92vh;display:flex;align-items:center}
+  .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.72) contrast(1.08) saturate(1.12)}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 38%,rgba(56,189,248,0.18),rgba(2,6,23,0.85) 78%)}
+  .hero-title{text-transform:uppercase;letter-spacing:.18em;max-width:none;text-shadow:0 0 28px rgba(56,189,248,.45)}
+  .brand .mark{box-shadow:0 0 18px rgba(56,189,248,.55)}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;margin-bottom:2.2rem}
+  .skill{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center}
+  .skill img{width:min(180px,70%);height:auto;filter:drop-shadow(0 0 14px rgba(56,189,248,.65));transition:transform .25s ease,filter .25s ease}
+  .skill:hover img{transform:scale(1.06);filter:drop-shadow(0 0 24px rgba(56,189,248,.9))}
+  .skill h3{margin:1rem 0 .5rem}.skill p{color:var(--muted);margin:0}
+  .yt{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+  .yt .embed{aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000}
+  .yt iframe{width:100%;height:100%;border:0}
+  .contact-form{display:grid;gap:.9rem;max-width:620px;margin:2rem auto 0;text-align:left}
+  .contact-form label{font-weight:700}
+  .contact-form input,.contact-form textarea{width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--line);background:rgba(2,6,23,.65);color:var(--text);font:inherit}
+  .contact-form button{justify-content:center;cursor:pointer}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
-<!-- HERO VIDEO MP4 -->
-<div class="hero">
-  <video autoplay muted loop playsinline>
-    <source src="video-drone.mp4" type="video/mp4" />
-    Votre navigateur ne supporte pas la vidéo HTML5.
-  </video>
-<div class="hero-content">
-    <a href="https://www.instagram.com/airfeelingfpv/" target="_blank" style="text-decoration:none;color:inherit"><h1>Air Feeling</h1></a>
-    <p>Voir le monde autrement : Vidéo, photographie et services par drone</p>
-    <a href="https://www.instagram.com/airfeelingfpv/" target="_blank" class="yt-link">📸 Instagram</a>
-</div>
-</div>
-
-<section>
-  <h2>Pilote de drone professionnel pour vidéo et photographie aérienne</h2>
-  <p>
-	Air Feeling est une entreprise spécialisée dans la vidéo par drone, la photographie et une gamme complète de services aériens, offrant une perspective unique pour valoriser vos projets : 
-	Pilote de drone professionnel et réalisateur, je crée des images aériennes à forte dimension cinématographique.
-	Entre technologie et création, mon parcours mêle technologie, photographie et cinéma. 
-	Autodidacte, j’ai transformé une passion pour l’image en un métier dédié à la mise en valeur 
-	de projets à travers des prises de vue aériennes immersives et maîtrisées.
-	Précision et créativité sont mes alliés pour accompagner les entreprises, collectivités et particuliers 
-	dans la valorisation de leurs projets.
-  </p>
-</section>
-
-<section>
-<h2>Prestations Aériennes par Drone</h2>
-<p>Je vous propose des solutions sur mesure pour répondre à tous vos besoins en matière de contenu visuel aérien. Mon savoir-faire couvre un large éventail de services pour garantir un résultat à la hauteur de vos attentes.</p>
-  <div class="services">
-    <div class="card service-card">
-      <img src="logo-video-fpv.png" alt="Vidéo par drone cinématique" class="service-icon" />
-      <h3>Vidéo par drone cinématique</h3>
-      <p>Je réalise des films immersifs et des vidéos promotionnelles à forte valeur ajoutée. Que ce soit pour la communication d'entreprise, la promotion touristique, des clips musicaux ou la couverture d'événements, Ma maîtrise de la <b>vidéo par drone</b> assure un rendu dynamique et professionnel.</p>
-    </div>
-    <div class="card service-card">
-      <img src="logo-photo-fpv.png" alt="Photographie et inspection drone" class="service-icon" />
-      <h3>Photographie Aérienne et Inspection Technique</h3>
-      <p>Bénéficiez de la précision de la <b>photographie aérienne par drone</b> pour la valorisation de biens immobiliers, le suivi de chantiers ou <b>l'inspection technique</b> d'infrastructures. Mes images haute résolution fournissent des détails cruciaux et une vue d'ensemble inégalée.</p>
-    </div>
-    <div class="card service-card">
-      <img src="logo-montage.png" alt="Montage et mise en scène" class="service-icon" />
-      <h3>Mise en Scène et Montage Vidéo</h3>
-      <p>Au-delà de la capture d'images, Je vous propose un service complet de post-production. Mon expertise en <b>montage vidéo</b>, en storytelling et en <b>mise en scène cinématique</b> transforme les séquences brutes en un récit visuel cohérent et percutant, prêt à captiver votre audience.</p>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Air Feeling FPV — accueil">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="5" cy="5" r="2.4"/><circle cx="19" cy="5" r="2.4"/><circle cx="5" cy="19" r="2.4"/><circle cx="19" cy="19" r="2.4"/><rect x="9.5" y="9.5" width="5" height="5" rx="1.2"/></svg>
+      </span>
+      <span>Air Feeling<small>Grenoble</small></span>
+    </a>
+    <nav class="main" aria-label="Navigation principale">
+      <a href="#films">Films</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#approche">Approche</a>
+      <a href="#tarifs">Tarifs</a>
+    </nav>
+    <div class="actions">
+      <a class="btn instagram" href="https://www.instagram.com/airfeelingfpv/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn primary" href="#contact">Demander un devis</a>
     </div>
   </div>
-</section>
+</header>
 
-<section>
-  <h2>Galerie vidéos</h2>
-  <div class="gallery">
-    <iframe src="https://www.youtube.com/embed/_gzGJmTrqRI" allowfullscreen></iframe>
-    <iframe src="https://www.youtube.com/embed/y9A6D9xWC6s" allowfullscreen></iframe>
-    <iframe src="https://www.youtube.com/shorts/2KNN0jhloxk" allowfullscreen></iframe>
+<main id="contenu">
+  <!-- ================= HERO ================= -->
+  <div class="hero" id="top">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="video-drone.mp4" type="video/mp4"></video>
+    <div class="wrap">
+      <span class="kicker">Présentation</span>
+      <h1 class="hero-title">AIR FEELING</h1>
+      <p class="lead"><strong>Votre histoire, en poursuite drone FPV.</strong></p>
+      <p class="lead">
+        Basé à Grenoble, <strong>Air Feeling</strong> raconte l'histoire 
+		d'un <strong>sportif</strong>, d'un <strong>lieu</strong> ou d'un
+        <strong>événement</strong>, en plans au sol et en FPV, au plus près de l'action.
+        Sport, entreprise, tourisme, immobilier, automobile, fêtes : si ça bouge, ça se filme.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Demander un devis</a>
+        <a class="btn" href="#films">Voir les films</a>
+      </div>
+      <div class="proof-line">
+        <span><span class="dot"></span> Basé à Grenoble, interventions en Auvergne-Rhône-Alpes et partout en France</span>
+      </div>
+    </div>
   </div>
-</section>
 
-<section>
-<h2>Pourquoi Choisir Air Feeling ?</h2>
-<p>Faire appel à Air Feeling, c’est choisir un partenaire de confiance qui combine la passion de l'image et la rigueur technique. En tant que <b>pilote de drone professionnel</b>, nous nous engageons à fournir des prestations de haute qualité, en respectant scrupuleusement la réglementation en vigueur. Notre objectif est de vous livrer des images qui non seulement répondent à vos besoins mais qui subliment également votre projet.</p>
-<h2>Contact</h2>
-<p>Pour toute demande d'information ou pour obtenir un devis personnalisé, n'hésitez pas à me contacter. Basé à Grenoble, j'interviens en France pour donner de la hauteur à vos ambitions.</p>
-  <form action="https://formsubmit.co/airfeelingfpv@gmail.com" method="POST">
-    <input type="text" name="name" placeholder="Votre nom" required />
-    <input type="email" name="email" placeholder="Votre email" required />
-    <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
-    <button type="submit">Envoyer</button>
-  </form>
-</section>
+  <!-- ================= FILMS ================= -->
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Films</span>
+        <h2>Des histoires filmées au plus près</h2>
+        <p>Chaque film suit un sportif, un lieu ou un événement, du premier plan au sol jusqu'à la poursuite en drone FPV. Cliquez pour regarder sur Instagram.</p>
+      </div>
+      <div class="reels">
+        <a class="reel t1" href="https://www.instagram.com/reel/DhlOUNoI8r9/" target="_blank" rel="noopener" aria-label="Regarder le récap 2026 sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Récap</span>
+          <h3>Récap 2026</h3>
+          <p>Une année de poursuites en drone FPV</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+        <a class="reel t2" href="https://www.instagram.com/reel/DhLccBFhjFw/" target="_blank" rel="noopener" aria-label="Regarder le film Alexandre Giroud sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Automobile · mécanique</span>
+          <h3>Alexandre Giroud, quad Dakar</h3>
+          <p>Poursuite rapprochée d'un pilote quad en préparation du Dakar.</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+        <a class="reel t3" href="https://www.instagram.com/reel/DhYVWFXIZGP/" target="_blank" rel="noopener" aria-label="Regarder le film mère noël en moto sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Moto</span>
+          <h3>La mère noël en moto</h3>
+          <p>Une virée moto filmée en collaboration, au ras du bitume.</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+        <a class="reel t4" href="https://www.instagram.com/reel/DUfdQF6iJzc/" target="_blank" rel="noopener" aria-label="Regarder le film Tanner Aslin sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Ski · snow</span>
+          <h3>Tanner Aslin, monoski</h3>
+          <p>Session en monoski suivie en drone FPV.</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+        <a class="reel t5" href="https://www.instagram.com/reel/DakkUoio__I/" target="_blank" rel="noopener" aria-label="Regarder le film wakeboard SNCBFG sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Watersports SNCBFG</span>
+          <h3>Wakeboard SNCBFG</h3>
+          <p>au ras de l'eau, caméra collée au rider.</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+        <a class="reel t6" href="https://www.instagram.com/reel/DhdfaGHImZg/" target="_blank" rel="noopener" aria-label="Regarder le film sandboard Huacachina sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Sandboard</span>
+          <h3>Juan et Kylie, deux sandboarders à Huacachina - Perù</h3>
+          <p>L'histoire d'un ride de dune à Huacachina - Pérou</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+        <a class="reel t7" href="https://www.instagram.com/reel/Dg2p8znIzqb/" target="_blank" rel="noopener" aria-label="Regarder le film parapente Huacachina sur Instagram">
+          <span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cat">Parapente</span>
+          <h3>Parapente sur les dunes</h3>
+          <p>IcaroGliding au-dessus des dunes de Huacachina.</p>
+          <span class="watch">Regarder le film →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="youtube" class="alt"><div class="wrap"><div class="sec-head"><span class="kicker">Galerie vidéos</span><h2>Sur YouTube</h2></div><div class="yt">
+        <div class="embed"><iframe src="https://www.youtube.com/embed/flmgjOjus60" title="Tope Downhill Socabaya - Perù" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="embed"><iframe src="https://www.youtube.com/embed/CjX0ahr0ON0" title="Antoine Tamisier - Chamrousse Bike Park" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="embed"><iframe src="https://www.youtube.com/embed/8PLrbHdV84k" title="Karting - Crolles" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      </div></div></section>
+
+  <!-- ================= PRESTATIONS ================= -->
+  <section id="prestations" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Prestations</span>
+        <h2>Bien plus qu'un outils, une histoire</h2>
+        <p>Le drone FPV en poursuite est plus qu'un outil, il raconte une histoire. Voici ce que Air Feeling filme pour les marques, les collectivités, les organisateurs et les particuliers, à Grenoble, en Auvergne-Rhône-Alpes et partout en France.</p>
+      </div>
+      <div class="skills">
+        <article class="skill"><img src="logo-video-fpv.png" alt="Logo vidéo FPV Air Feeling"><h3>Vidéo FPV</h3><p>Poursuite rapprochée et plans-séquences immersifs, au plus près de l'action.</p></article>
+        <article class="skill"><img src="logo-photo-fpv.png" alt="Logo photographie aérienne Air Feeling"><h3>Photo aérienne</h3><p>Images aériennes pour valoriser un lieu, un bien, un événement ou un territoire.</p></article>
+        <article class="skill"><img src="logo-montage.png" alt="Logo montage et storytelling Air Feeling"><h3>Montage et storytelling</h3><p>Une histoire construite au montage, plans au sol et FPV, prête à publier.</p></article>
+      </div>
+      <div class="cats">
+        <article class="cat-card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div>
+          <h3>Sport et événements</h3>
+          <p>Suivre un athlète ou une épreuve au plus près, et raconter ce qui se joue vraiment.</p>
+          <ul>
+            <li>Ski, snowboard, parapente, VTT descente</li>
+            <li>Watersports, longboard, escalade, canyoning</li>
+            <li>Compétitions, festivals, événements sportifs</li>
+          </ul>
+        </article>
+        <article class="cat-card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+          <h3>Entreprise et commerce</h3>
+          <p>Montrer vos locaux, vos équipes et votre savoir-faire en un plan-séquence qui traverse les lieux.</p>
+          <ul>
+            <li>Visites immersives d'ateliers, usines, commerces</li>
+            <li>Contenus réseaux sociaux, lancements, inaugurations</li>
+            <li>Films de marque courts et dynamiques</li>
+          </ul>
+        </article>
+        <article class="cat-card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="m5 20 5-11 4 6 2.5-3.5L21 20"/></svg></div>
+          <h3>Tourisme et collectivités</h3>
+          <p>Donner envie de venir : un territoire, une station, un patrimoine racontés en mouvement.</p>
+          <ul>
+            <li>Stations, offices de tourisme, destinations</li>
+            <li>Châteaux, villages, sites naturels et culturels</li>
+            <li>Montgolfières, trains et voitures anciens</li>
+          </ul>
+        </article>
+        <article class="cat-card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div>
+          <h3>Immobilier et lieux</h3>
+          <p>Traverser un bien, un hôtel ou un domaine en continu, de l'extérieur jusqu'au cœur des pièces.</p>
+          <ul>
+            <li>Maisons, domaines, hôtels, gîtes, restaurants</li>
+            <li>Parcs de loisirs, karting, laser game</li>
+            <li>Plans-séquences intérieur / extérieur</li>
+          </ul>
+        </article>
+        <article class="cat-card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16 6.5 9.5A2 2 0 0 1 8.5 8h7a2 2 0 0 1 2 1.5L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.6"/><circle cx="16.5" cy="20" r="1.6"/></svg></div>
+          <h3>Automobile et mécanique</h3>
+          <p>Moto, quad, rallye, drift : la vitesse se filme en poursuite, pas depuis le bord de la piste.</p>
+          <ul>
+            <li>Rallye, drift, moto, quad, sports mécaniques</li>
+            <li>Concessionnaires, garages, préparateurs</li>
+            <li>Événements et rassemblements auto / moto</li>
+          </ul>
+        </article>
+        <article class="cat-card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="2.4"/></svg></div>
+          <h3>Fêtes et feux d'artifice</h3>
+          <p>Fêtes de village, spectacles et feux d'artifice filmés de l'intérieur, dans le cadre réglementaire.</p>
+          <ul>
+            <li>Fêtes communales, spectacles, animations</li>
+            <li>Feux d'artifice, illuminations</li>
+            <li>Dérogations et autorisations préparées en amont</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= APPROCHE ================= -->
+  <section id="approche">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Approche</span>
+        <h2>Storyteller, pas seulement pilote</h2>
+        <p>Un beau plan ne suffit pas. Je construis chaque film comme une histoire : une promesse dès les premières secondes, un effort, une bascule, une arrivée.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>L'histoire d'abord</h3>
+          <p>On définit ensemble ce que le film raconte : le sportif et son défi, le lieu et ce qui le rend unique, l'événement et son moment fort.</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>Plans au sol + drone FPV</h3>
+          <p>Les plans au sol posent le contexte et les visages, la poursuite FPV apporte la vitesse et l'immersion. Les deux ensemble font le récit.</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>Formats prêts à publier</h3>
+          <p>Films verticaux pensés pour les réseaux sociaux, et versions adaptées à vos autres supports. On convient du format avant le tournage.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TARIFS ================= -->
+  <section id="tarifs" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Tarifs</span>
+        <h2>Des tarifs simples</h2>
+        <p>Basé à Grenoble, j'interviens en Auvergne-Rhône-Alpes et partout en France. Déplacement à convenir selon la distance. De préférence le week-end, autres créneaux à discuter selon le projet.</p>
+      </div>
+      <div class="prices">
+        <article class="price">
+          <span class="label">Demi-journée</span>
+          <div class="amount">400&nbsp;€</div>
+          <p>Pour un tournage ciblé : un sportif, un lieu, un moment d'événement.</p>
+          <ul>
+            <li>Préparation et repérage du tournage</li>
+            <li>Plans au sol + poursuite FPV</li>
+            <li>Film monté au format convenu</li>
+            <li>Autorisations de vol gérées</li>
+          </ul>
+          <a class="btn" href="#contact">Réserver une demi-journée</a>
+        </article>
+        <article class="price featured">
+          <span class="label">Journée</span>
+          <div class="amount">800&nbsp;€</div>
+          <p>Pour raconter une histoire complète, sur plusieurs spots ou toute la durée d'un événement.</p>
+          <ul>
+            <li>Préparation et repérage du tournage</li>
+            <li>Plans au sol + poursuite FPV, plusieurs sessions</li>
+            <li>Film monté au format convenu</li>
+            <li>Autorisations de vol gérées</li>
+          </ul>
+          <a class="btn primary" href="#contact">Réserver une journée</a>
+        </article>
+        <article class="price">
+          <span class="label">Sur mesure</span>
+          <div class="amount">Devis</div>
+          <p>Projet plus large ou plus court, plusieurs jours, déplacement lointain ou format particulier : parlons-en.</p>
+          <ul>
+            <li>Événements sur plusieurs jours</li>
+            <li>Séries de films, suivi de saison</li>
+            <li>Interventions partout en France</li>
+            <li>Proposition adaptée à votre budget</li>
+          </ul>
+          <a class="btn" href="#contact">Décrire mon projet</a>
+        </article>
+      </div>
+      <p class="prices-note">Déplacement à convenir selon la distance depuis Grenoble. Ouvert à toute proposition : décrivez votre projet, je vous réponds avec un devis clair.</p>
+    </div>
+  </section>
+
+  <!-- ================= CADRE PRO ================= -->
+  <section id="cadre">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cadre professionnel</span>
+        <h2>Un tournage préparé et assuré</h2>
+        <p>La créativité ne dispense pas du cadre. Chaque tournage est préparé en amont, en sécurité pour les personnes et en règle avec la réglementation.</p>
+      </div>
+      <div class="frame">
+        <article class="item">
+          <h3>Assurance RC pro</h3>
+          <p>Responsabilité civile professionnelle drone</p>
+        </article>
+        <article class="item">
+          <h3>Télépilote déclaré</h3>
+          <p>Activité de télépilote déclarée, vols réalisés dans le respect de la réglementation en vigueur.</p>
+        </article>
+        <article class="item">
+          <h3>Autorisations gérées</h3>
+          <p>Déclarations, autorisations de lieu et, quand le projet l'exige, dérogations préparées en amont du tournage.</p>
+        </article>
+        <article class="item">
+          <h3>Sécurité d'abord</h3>
+          <p>Repérage, briefing et trajectoires pensées pour ne jamais survoler le public. Si les conditions ne sont pas réunies, on reporte.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="contact-box">
+        <h2>Un sportif, un lieu, un événement à raconter ?</h2>
+        <p>Écrivez-moi avec votre projet, le lieu et la date envisagée, de préférence un week-end. Je vous réponds avec une proposition et un devis clair.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:airfeelingfpv@gmail.com?subject=Demande%20de%20devis%20FPV">airfeelingfpv@gmail.com</a>
+          <a class="btn instagram" href="https://www.instagram.com/airfeelingfpv/" target="_blank" rel="noopener">Instagram @airfeelingfpv</a>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/airfeelingfpv@gmail.com" method="POST">
+          <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="5" required placeholder="Votre projet, le lieu, la date envisagée…"></textarea></label>
+          <button class="btn primary" type="submit">Envoyer ma demande</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <p>© 2025 Air Feeling – Pilote de drone professionnel</p>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Air Feeling — Prise de vue drone immersive à Grenoble, Auvergne-Rhône-Alpes, France.</span>
+    <nav aria-label="Liens de bas de page">
+      <a href="#films">Films</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="mailto:airfeelingfpv@gmail.com">Contact</a>
+      <a href="https://www.instagram.com/airfeelingfpv/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
 </footer>
 
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
